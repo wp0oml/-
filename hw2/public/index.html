@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>王芃 · 作品归档（作业 2）</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <p class="eyebrow">Vibe Coding · 作业 2</p>
+        <h1>作品归档</h1>
+        <p class="lede">
+          数据来自服务器 SQLite 数据库（展览与作品表）。选择展览即可加载对应作品列表。
+        </p>
+      </div>
+      <div class="stats" id="stats" aria-live="polite">
+        <span class="pill">加载统计中…</span>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="panel">
+        <h2>展览</h2>
+        <ul id="exhibition-list" class="list"></ul>
+      </section>
+      <section class="panel">
+        <h2>作品</h2>
+        <div id="artworks" class="cards"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>API：<code>/api/exhibitions</code> · <code>/api/exhibitions/:id/artworks</code></span>
+      <span id="api-base"></span>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

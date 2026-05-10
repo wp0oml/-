@@ -1,0 +1,5 @@
+node_modules/
+hw2/node_modules/
+hw2/data/*.db
+.DS_Store
+*.log
